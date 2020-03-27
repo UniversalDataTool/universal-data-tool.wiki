@@ -19,7 +19,9 @@ df.set_index("filename", inplace=True)
 df.drop(np.NaN, inplace=True)
 df.reset_index(inplace=True)
 
-databunch = ImageDataBunch.from_df(".", df, folder="./images", seed=42, label_col="filename")
+data = ImageDataBunch.from_df(".", idb_df, folder="./images", seed=42,
+                              label_col="output.classification", bs=1, size=224,
+                              ds_tfms=get_transforms()).normalize(imagenet_stats)
 ```
 
-Now your databunch is ready for some models!
+Now your databunch is ready for some learning!
