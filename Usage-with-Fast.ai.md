@@ -20,7 +20,7 @@ df.drop(np.NaN, inplace=True)
 df.reset_index(inplace=True)
 
 data = ImageDataBunch.from_df(".", idb_df, folder="./images", seed=42,
-                              label_col="output.classification", bs=1, size=224,
+                              label_col="output.classification", bs=4, size=224,
                               ds_tfms=get_transforms()).normalize(imagenet_stats)
 ```
 
