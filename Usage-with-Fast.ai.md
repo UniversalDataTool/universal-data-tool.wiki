@@ -2,7 +2,7 @@ Universal Data Tool files integrate easily with fast.ai libraries. First, export
 
 # Usage with ImageDataBunch
 
-Move all your files into some kind of "images" directory on the GPU machine. Then run code similar to something below. The example below is for image classification, but you should be able to modify the steps for other image tasks.
+Move all your files into some kind of "images" directory on the GPU machine. Then run code similar to the code below. The example below is for image classification, but you should be able to modify the steps for other image tasks.
 
 ```python
 from fastai import *
