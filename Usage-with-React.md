@@ -1,0 +1,30 @@
+First, install the universal-data-tool to your react project.
+
+```bash
+npm install universal-data-tool
+```
+
+```javascript
+import React from "react"
+import UniversalDataViewer from "universal-data-tool/components/UniversalDataViewer"
+
+export default () => (
+  <UniversalDataViewer
+    hideHeader // optional default: false (show header)
+
+    // oha is where you put your UDT formatted object
+    // Read more about this format here:
+    // https://github.com/UniversalDataTool/udt-format
+    oha={{
+      interface: { type: "..." },
+      taskData: [/* ... */],
+      // ...
+    }}
+
+    // when data is saved this is called
+    onSaveTaskOutputItem={(dataIndex, response) => {
+      // do something
+    }}
+  />
+)
+```
