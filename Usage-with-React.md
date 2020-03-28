@@ -4,6 +4,8 @@ First, install the universal-data-tool to your react project.
 npm install universal-data-tool
 ```
 
+Now import the `UniversalDataViewer` component...
+
 ```javascript
 import React from "react"
 import UniversalDataViewer from "universal-data-tool/components/UniversalDataViewer"
