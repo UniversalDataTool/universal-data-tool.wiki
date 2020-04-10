@@ -22,7 +22,13 @@ labels = pd.DataFrame(data={
     "output": df["output"]
 })
 
-data = ImageDataBunch.from_df(".", labels, folder="./images", seed=42,
+# OPTIONAL: Delete bad images and remove missing images
+verify_images("./images", delete=True)
+missing_images = list([img for img in labels["image"] if not(Path("./images") / img).exists()])
+labels = labels[~labels["image"].isin(missing_images)]
+
+# Create ImageDataBunch
+data = ImageDataBunch.from_df(".", labels, folder="images", seed=42,
                               label_col="output", bs=4, size=224,
                               ds_tfms=get_transforms()).normalize(imagenet_stats)
 
