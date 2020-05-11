@@ -1,0 +1,1 @@
+To develop the vanilla javascript bundle, you'll need to run `npm run build:vanilla:dev` in one terminal and `npm run storybook` in another. The vanilla tests should then work in the storybook.
