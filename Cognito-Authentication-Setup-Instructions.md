@@ -1,6 +1,6 @@
 ## 1. Create a User Pool
 
-Navigate to ... in AWS and click create User Pool. Use whatever password settings are best for your organization.
+Navigate to `Cognito` in AWS and click create Manage User Pools. Use whatever password settings are best for your organization.
 
 ![user pool](https://user-images.githubusercontent.com/1910070/82127422-5e7c4800-9781-11ea-96d3-ee12e97fbbda.png)
 
