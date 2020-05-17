@@ -1,3 +1,5 @@
+> Note: This wiki page is a work in progress, if you have any questions please jump on our slack- we're happy to help and improve this document as we go.
+
 ## 1. Create a User Pool
 
 Navigate to `Cognito` in AWS and click create Manage User Pools. Use whatever password settings are best for your organization.
@@ -6,7 +8,7 @@ Navigate to `Cognito` in AWS and click create Manage User Pools. Use whatever pa
 
 ## 2. Create an Identity Pool
 
-Navigate to ... in AWS.
+Navigate to Federated Idenitities in AWS and create an identity pool.
 
 <!-- ![screenshot create identity pool]() -->
 
@@ -16,19 +18,15 @@ Create a new IAM role. Then review this role in IAM.
 
 Create a bucket with public read permissions. In the "Permissions" tab, allow everyone to read and write objects to the S3 bucket.
 
-Copy the CORs configuration from the Amplify docs.
+Copy the [CORs configuration from the Amplify docs](https://docs.amplify.aws/lib/storage/getting-started/q/platform/js#using-amazon-s3)
 
 ## 4. Configure IAM Roles
 
-Navigate to IAM panel by searching for the IAM service. You'll have a bunch of newly created Congito roles.
+Navigate to IAM panel by searching for the IAM service. You'll have a bunch of newly created Cognito roles. Use the instructions on the Amplify docs [getting started page and create an Auth and Unauth policy](https://docs.amplify.aws/lib/storage/getting-started/q/platform/js#using-amazon-s3) for your new IAM users.
 
-Google "Amplify Cognito S3 role", then hit getting started docs. Then you want to grab the policy under "Using Amazon S3".
-
-Add the policy you copied with "Attach Policy" to the User Role. Make sure to replace the "example bucket name" with the name of your bucket.
+Add each policy you copied with "Attach Policy" to the User Role. Make sure to replace the "example bucket name" with the name of your bucket.
 
 Create the policy, give it a name like "UDTTestBucketRole".
-
-Grab the "Unauth Role" from the Amplify docs, add this role to the "Unauth" user.
 
 ## 5. Create Example User
 
