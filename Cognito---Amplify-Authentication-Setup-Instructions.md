@@ -13,6 +13,8 @@ After creating the user pool, go to "App Clients" in the sidebar. Create an App 
 * Uncheck "Generate Client Secret"
 * Check "Enable user password based authentication
 
+![app client](https://user-images.githubusercontent.com/1910070/82192862-8f17cb00-98c2-11ea-8831-36166dfe78e7.png)
+
 ## 2. Create an Identity Pool
 
 Navigate to Federated Idenitities in AWS and create an identity pool.
