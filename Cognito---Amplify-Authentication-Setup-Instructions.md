@@ -6,6 +6,13 @@ Navigate to `Cognito` in AWS and click create Manage User Pools. Use whatever pa
 
 ![user pool](https://user-images.githubusercontent.com/1910070/82127422-5e7c4800-9781-11ea-96d3-ee12e97fbbda.png)
 
+## 1.1 Create App Client
+
+After creating the user pool, go to "App Clients" in the sidebar. Create an App Client, but make sure to do the following:
+
+* Uncheck "Generate Client Secret"
+* Check "Enable user password based authentication
+
 ## 2. Create an Identity Pool
 
 Navigate to Federated Idenitities in AWS and create an identity pool.
