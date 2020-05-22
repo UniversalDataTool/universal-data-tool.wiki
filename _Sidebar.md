@@ -6,7 +6,7 @@
   * [Usage with Fast.ai](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-Fast.ai)
   * [Usage with Pandas](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-Pandas)
   * [Usage with React](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-React)
-* French
+* Français
   * [Instructions de configuration de l'authentification Cognito Amplify](https://github.com/UniversalDataTool/universal-data-tool/wiki/Instruction-de-configuration-de-cognito-amplify)
   * [Guide de développement: Vanilla Javascript Bundle](https://github.com/UniversalDataTool/universal-data-tool/wiki/Guide-de-d%C3%A9veloppement:-vanilla-javascript-bundle)
   * [Démarrer avec Universal-Data-Tool](https://github.com/UniversalDataTool/universal-data-tool/wiki/D%C3%A9marrer-avec-Universal-Data-Tools)
