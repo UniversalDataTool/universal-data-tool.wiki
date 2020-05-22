@@ -14,8 +14,8 @@ export default () => (
   <UniversalDataViewer
     hideHeader // optional default: false (show header)
 
-    // oha is where you put your UDT formatted object
-    // Read more about this format here:
+    // oha est là où vous placer votre objet avec le format udt
+    // Pour lire plus sur ce format:
     // https://github.com/UniversalDataTool/udt-format
     oha={{
       interface: { type: "..." },
@@ -23,9 +23,9 @@ export default () => (
       // ...
     }}
 
-    // when data is saved this is called
+    // Quand les données sont sauvegardées ceci sera appelé
     onSaveTaskOutputItem={(dataIndex, response) => {
-      // do something
+      // fait quelque chose
     }}
   />
 )
