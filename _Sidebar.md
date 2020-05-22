@@ -13,4 +13,4 @@
   * [Installation](https://github.com/UniversalDataTool/universal-data-tool/wiki/Installation-de-Universal-Data-Tools)
   * [Usage avec Fast.ai](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-Fast.ai)
   * [Usage avec Pandas](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-Pandas)
-  * [Usage avec React](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-React)
+  * [Usage avec React](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-avec-React)
