@@ -1,5 +1,5 @@
 * English
-  * [Congito Amplify Authentication Setup Instructions](https://github.com/UniversalDataTool/universal-data-tool/wiki/Cognito---Amplify-Authentication-Setup-Instructions)
+  * [Cognito Amplify Authentication Setup Instructions](https://github.com/UniversalDataTool/universal-data-tool/wiki/Cognito---Amplify-Authentication-Setup-Instructions)
   * [Development Guide: Vanilla Javascript Bundle](https://github.com/UniversalDataTool/universal-data-tool/wiki/Development-Guide:-Vanilla-Javascript-Bundle)
   * [Getting Started with Universal Data Tool](https://github.com/UniversalDataTool/universal-data-tool/wiki/Getting-Started-with-Universal-Data-Tool)
   * [Installation](https://github.com/UniversalDataTool/universal-data-tool/wiki/Installation)
