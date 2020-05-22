@@ -7,7 +7,7 @@
   * [Usage with Pandas](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-Pandas)
   * [Usage with React](https://github.com/UniversalDataTool/universal-data-tool/wiki/Usage-with-React)
 * French
-  * [Instructions de configuration de l'authentification Cognito Amplify](https://github.com/UniversalDataTool/universal-data-tool/wiki/Cognito---Amplify-Authentication-Setup-Instructions)
+  * [Instructions de configuration de l'authentification Cognito Amplify](https://github.com/UniversalDataTool/universal-data-tool/wiki/Instruction-de-configuration-de-cognito-amplify)
   * [Guide de développement: Vanilla Javascript Bundle](https://github.com/UniversalDataTool/universal-data-tool/wiki/Cognito---Amplify-Authentication-Setup-Instructions)
   * [Démarrer avec Universal-Data-Tool](https://github.com/UniversalDataTool/universal-data-tool/wiki/Getting-Started-with-Universal-Data-Tool)
   * [Installation](https://github.com/UniversalDataTool/universal-data-tool/wiki/Installation)
