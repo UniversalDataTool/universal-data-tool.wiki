@@ -1,6 +1,7 @@
 We use [ react-i18next](https://react.i18next.com/) as internalization(i18n) library.
 
 In `/src/i18n/locales` there is folders for each language. You need to create a folder with language you will add or you can click to a folder you want to edit.
+<br>
 ![Folder structure](https://i.imgur.com/AnMVhGH.png)
 
 In our structure there is translation file which is `translations.json` for each language. You need to create a new `translations.json` file under the folder you created or you can open a `translations.json` file you want to edit.
