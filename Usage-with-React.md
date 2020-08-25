@@ -17,14 +17,18 @@ export default () => (
     // oha is where you put your UDT formatted object
     // Read more about this format here:
     // https://github.com/UniversalDataTool/udt-format
-    oha={{
+    dataset={{
       interface: { type: "..." },
-      taskData: [/* ... */],
+      samples: [/* ... */],
       // ...
     }}
 
+    onExit={(action: "go-to-prev" | "go-to-next" | undefined ) => {
+       // Called when user hits "Save", "Next", or "Prev"
+    }}
+
     // when data is saved this is called
-    onSaveTaskOutputItem={(dataIndex, response) => {
+    onModifySample={(sampleIndex, newSampleData) => {
       // do something
     }}
   />
