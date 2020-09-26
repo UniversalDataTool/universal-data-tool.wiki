@@ -1,5 +1,5 @@
 * English
-  * [Go to docs.universaldatatool.com](https://docs.universaldatatool.com)
+  * [Go to docs](https://docs.universaldatatool.com)
 * Français
   * [Instructions de configuration de l'authentification Cognito Amplify](https://github.com/UniversalDataTool/universal-data-tool/wiki/Instruction-de-configuration-de-cognito-amplify)
   * [Guide de développement: Vanilla Javascript Bundle](https://github.com/UniversalDataTool/universal-data-tool/wiki/Guide-de-d%C3%A9veloppement:-vanilla-javascript-bundle)
